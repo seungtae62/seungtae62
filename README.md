@@ -1,8 +1,8 @@
 ### Hello, I'm Seungtae. 👋
 
-I like to build scalable edge-cloud systems, working with Kubernetes, using Go, Python, Java and AI.
+I specialize in building AI Agent Layers on Edge-Cloud infrastructures using Kubernetes.
 
-🔭 Currently working on: MLOps and Edge-Cloud System  
+🔭 Currently working on: AI Agent, MLOps, Edge-Cloud System  
 💬 Open to collaborate on cloud-native projects 
 
 ---
